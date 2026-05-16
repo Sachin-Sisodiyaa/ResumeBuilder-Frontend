@@ -1,4 +1,4 @@
 export const environment = {
-  production: false,
-  apiBaseUrl: 'http://localhost:8090'
+  production: true,
+  apiBaseUrl: 'https://resumebuilder-gateway.onrender.com'
 };
